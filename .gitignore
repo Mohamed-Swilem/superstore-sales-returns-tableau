@@ -1,0 +1,17 @@
+# Credentials and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.venv/
+__pycache__/
+*.py[cod]
+# Desktop and BI temporary files
+~$*
+*.tmp
+*.bkp
+.DS_Store
+Thumbs.db
+.pbi/localSettings.json
+.pbi/cache.abf

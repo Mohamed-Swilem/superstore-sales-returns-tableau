@@ -1,0 +1,37 @@
+[
+  {
+    "path": "artifacts/Sales Task.twbx",
+    "bytes": 1203586,
+    "sha256": "98bee6e840b3f7e69b156b6c9766254c0f9db12888000d9f06ed9d7e6cdacd1d"
+  },
+  {
+    "path": "images/worksheet-01.png",
+    "bytes": 3629,
+    "sha256": "c9846c80e8b3d5439362a724338f032396fb7d60924e1170ecd097ed42684755"
+  },
+  {
+    "path": "images/worksheet-02.png",
+    "bytes": 5006,
+    "sha256": "98d91d90399642088ebe04e115e45fb5040d6197beedc3521d509c0d5a1c93f8"
+  },
+  {
+    "path": "images/worksheet-03.png",
+    "bytes": 4110,
+    "sha256": "91ce3ab5d75be5c1e1f2b260570a3b4d299383d4e9c5bd4927bdafe3a8ba23da"
+  },
+  {
+    "path": "images/worksheet-04.png",
+    "bytes": 6613,
+    "sha256": "f9420c0a4c9a8f49f7399bc846525c21402130c23a92f3b1e06010aefe39507d"
+  },
+  {
+    "path": "images/worksheet-05.png",
+    "bytes": 3532,
+    "sha256": "2653e83cc8911c1b3d0cc88505a98995d19d6f2750972726891a0ff1a640804c"
+  },
+  {
+    "path": "images/worksheet-06.png",
+    "bytes": 4174,
+    "sha256": "c800791c63f558855ea6e02705ff6dbc56542b139525a5f16586e986d98ec883"
+  }
+]
